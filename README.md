@@ -22,3 +22,11 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
 
 ## Links
 - Repository: https://github.com/J-Branches/Tioaquen-JeuelBriane-Porfolio
+- Live site: https://j-branches.github.io/Tioaquen-JeuelBriane-Porfolio/
+  
+## Screenshots
+![Desktop view](screenshots/desktop.jpg)
+![Mobile view](screenshots/mobile.jpg)
+
+## How to add a project
+Open `data/portfolio.json`, add a new object to the `projects` array, save, and refresh. No HTML or JavaScript changes are needed.
