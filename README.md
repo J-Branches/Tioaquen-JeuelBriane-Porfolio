@@ -26,7 +26,9 @@ HTML5, CSS3 (Flexbox, Grid, media queries), vanilla JavaScript, JSON, GitHub Pag
   
 ## Screenshots
 ![Desktop view](desktop.jpg)
+![Desktop view](desktop2.jpg)
 ![Mobile view](mobile.jpg)
+![Mobile view](mobile2.jpg)
 
 ## How to add a project
 Open `data/portfolio.json`, add a new object to the `projects` array, save, and refresh. No HTML or JavaScript changes are needed.
