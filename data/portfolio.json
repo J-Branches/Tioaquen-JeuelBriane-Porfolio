@@ -1,0 +1,70 @@
+{
+  "personalInfo": {
+    "name": "Jeuel Briane D. Tioaquen",
+    "title": "IT Student",
+    "tagline": "Building projects to simplyfy long tasks",
+    "image": "images/profile.jpg",
+    "imageAlt": "Portrait of Jeuel Briane Tioaquen playing the flute",
+    "ctaText": "View my projects",
+    "ctaLink": "#projects",
+    "about": [
+      "My name is Jeuel Briane Tioaquen, I am an IT student in Caraga State University, I got into IT because I am interested with technologies and also a bit of problem solving and logic.",
+      "Right now, I have learned C, a bit of Python, HTMLs CSS, Java and JavaScript I have made a simple quiz app, a website for canteens, and a simple hand written number reader."
+    ],
+    "interests": ["Music", "Gaming", "Web Development", "App Development"],
+    "goals": "My goal in for my carreer is to create simple apps or web apps to make some things in life easier, I especially want to help my church with simple technologies that can make our services a bit easier and less hassle.",
+    "email": "jeuel.branch@gmail.com",
+    "location": "Butuan City, Philippines"
+  },
+  "socialLinks": [
+    { "name": "Instagram", "url": "https://www.instagram.com/j.branchess/" },
+    { "name": "Facebook", "url": "https://www.facebook.com/jbranchess" }
+  ],
+  "skills": [
+    { "category": "Web Development", "items": ["HTML5", "CSS3", "JavaScript"] },
+    { "category": "Tools", "items": ["Git", "GitHub", "VS Code"] },
+    { "category": "Soft Skills", "items": ["Teamwork", "Communication", "Time management"] }
+  ],
+  "education": [
+    {
+      "institution": "Caraga State University",
+      "program": "Bachelor of Science in Information Technology",
+      "years": "2023 - Present",
+     "description": "Currently learning programming, web development, and computer systems fundamentals, with hands-on class projects in HTML, CSS, and JavaScript."
+    }
+  ],
+  "projects": [
+    {
+      "title": "CanteenEase",
+      "description": "My finals project from CSC 106, A canteen web app with sign-up, inventory, and receipt pages, built with HTML, CSS, and JavaScript.",
+      "image": "images/ce_gold.png",
+      "imageAlt": "Logo of CanteenEase",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://j-branches.github.io/CanteenEase/"
+    },
+    {
+      "title": "To Do List",
+      "description": "This was a simple html activity, A simple to-do-list that you can create, view ongoing, and remove finished or unfinished task.",
+      "image": "images/TDL.png",
+      "imageAlt": "Screenshot of TDL",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://j-branches.github.io/todo-list/TDL_website/TDL_website/"
+    },
+    {
+      "title": "MNIST Digit Recognizer",
+      "description": "A midterm project that trains an ANN and a CNN on the MNIST handwritten digit dataset in Python, compares their accuracy, and includes a small app for predicting digits.",
+      "image": "images/confusion_matrix.png",
+      "imageAlt": "Confusion matrix chart showing the digit classifier's prediction results",
+      "technologies": ["Python", "TensorFlow", "Neural Networks"],
+      "link": "https://drive.google.com/drive/folders/16_Z3qjiS6HTVBoZzYLllXuEYiYeCpTY2?usp=drive_link"
+    },
+    {
+      "title": "IT quiz",
+      "description": "A 10 item quiz about Information Technology",
+      "image": "images/quiz.png",
+      "imageAlt": "Question 1 of the quiz",
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "link": "https://j-branches.github.io/quiz/"
+    }
+  ]
+}
